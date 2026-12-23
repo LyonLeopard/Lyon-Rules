@@ -3,13 +3,7 @@ DOMAIN-SUFFIX,cdrcbank.com
 DOMAIN-SUFFIX,cdjtzhtc.com
 DOMAIN-SUFFIX,duoyi.com
 DOMAIN-SUFFIX,2980.com
-DOMAIN,casa.lyonyu.dev
-
-# Lyon Dev Domains
-DOMAIN,elixir-local.lyonyu.me
-
-# Lyon Home Domains
-DOMAIN-SUFFIX,lyonhome.dev
+DOMAIN-SUFFIX,ebopark.com
 
 DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,cm.steampowered.com
